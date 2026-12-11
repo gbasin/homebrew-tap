@@ -11,22 +11,22 @@ class Agentboard < Formula
   on_macos do
     on_arm do
       url "https://github.com/gbasin/agentboard/releases/download/v0.49.4/agentboard-darwin-arm64.tar.gz"
-      sha256 "55e4f2617909e608e299c152781efeaeefe1e9cfbbb36e2d7159f442c3843cf4"
+      sha256 "d008f745e5b9baf0ae1c95e3412674d2d262e5f7888c81de47f232fd61cfa998"
     end
     on_intel do
       url "https://github.com/gbasin/agentboard/releases/download/v0.49.4/agentboard-darwin-x64.tar.gz"
-      sha256 "41fbf2f7fade97a62df9374397ad9abab1f6ec825bb486713a89560131506f16"
+      sha256 "66b45cf4d1b5350e0cf0d88c7692a204a1f98f60ab952af5f12bff9be91a7398"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/gbasin/agentboard/releases/download/v0.49.4/agentboard-linux-arm64.tar.gz"
-      sha256 "5d80abd088f598f1dca3b2dd53515a14b72fd7b181fc4c872a04cdabe8b626cc"
+      sha256 "20545f38a0706336848fddd7f03c4c38c9dd1f95f70839cc4d3790d6f38d89c3"
     end
     on_intel do
       url "https://github.com/gbasin/agentboard/releases/download/v0.49.4/agentboard-linux-x64.tar.gz"
-      sha256 "0d5ab845111012095f37923a754c6b4627a28af61d4441dea829f3ff3ed8c019"
+      sha256 "f681e6a4479484f9685c7b1774753f0ae86e8fbb6c922ba356a441bbae2d7f69"
     end
   end
 
