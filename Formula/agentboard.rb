@@ -5,28 +5,28 @@
 class Agentboard < Formula
   desc "Web GUI for tmux optimized for AI agent TUIs"
   homepage "https://github.com/gbasin/agentboard"
-  version "0.49.5"
+  version "0.49.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gbasin/agentboard/releases/download/v0.49.5/agentboard-darwin-arm64.tar.gz"
-      sha256 "b1ff7fb2a2238008f79e7aa33671806701b34b62d111367ac3604c71459bbb47"
+      url "https://github.com/gbasin/agentboard/releases/download/v0.49.6/agentboard-darwin-arm64.tar.gz"
+      sha256 "84126c21bef5ec14b1322fd167a2faa2ccaf5a0ec3b61dff32c7aaf3242f3709"
     end
     on_intel do
-      url "https://github.com/gbasin/agentboard/releases/download/v0.49.5/agentboard-darwin-x64.tar.gz"
-      sha256 "d67ee1ba1f87d7392504de1ca112e65f6f98a6cfd9b62f6cc90ee2bf59612816"
+      url "https://github.com/gbasin/agentboard/releases/download/v0.49.6/agentboard-darwin-x64.tar.gz"
+      sha256 "b57ebe9dd9bff34b260a87a7c67cc5a34be4c500ef9fd797b36fa9bbfb80bf7f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gbasin/agentboard/releases/download/v0.49.5/agentboard-linux-arm64.tar.gz"
-      sha256 "46466c576251221df2196be6facd715a86114ee3de6b2308806f2a012ca4e251"
+      url "https://github.com/gbasin/agentboard/releases/download/v0.49.6/agentboard-linux-arm64.tar.gz"
+      sha256 "ec96c5f7ea879b62814b85171b0124ff933ace8d9305629eaa011b411d0fdc80"
     end
     on_intel do
-      url "https://github.com/gbasin/agentboard/releases/download/v0.49.5/agentboard-linux-x64.tar.gz"
-      sha256 "5a53ffd1f1528f4061b1f799b6d23945562adc3e95256f3dd53a4280ed256f88"
+      url "https://github.com/gbasin/agentboard/releases/download/v0.49.6/agentboard-linux-x64.tar.gz"
+      sha256 "6ff8a5a236d87240c48910433309fb4321dec941b20c9e4f0c91087ba16723c7"
     end
   end
 
